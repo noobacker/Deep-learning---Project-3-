@@ -4,6 +4,6 @@ test_nt_xent_gradient (test_math.Tests.test_nt_xent_gradient) ... ok
 test_split_and_subsets (test_math.Tests.test_split_and_subsets) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.027s
+Ran 4 tests in 0.020s
 
 OK
