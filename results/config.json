@@ -1,0 +1,36 @@
+{
+  "dataset": "sklearn digits",
+  "n_samples": 1797,
+  "split": [
+    1078,
+    359,
+    360
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "fractions": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "policies": [
+    "noise",
+    "shift_noise",
+    "shift_noise_mask"
+  ],
+  "ssl_epochs": 100,
+  "supervised_epochs": 100,
+  "max_batch": 128,
+  "temperature": 0.2,
+  "lr": 0.001,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 9,
+  "blas_threads": 1
+}

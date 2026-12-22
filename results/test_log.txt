@@ -1,0 +1,9 @@
+test_augmentation (test_math.Tests.test_augmentation) ... ok
+test_encoder_gradient (test_math.Tests.test_encoder_gradient) ... ok
+test_nt_xent_gradient (test_math.Tests.test_nt_xent_gradient) ... ok
+test_split_and_subsets (test_math.Tests.test_split_and_subsets) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.027s
+
+OK

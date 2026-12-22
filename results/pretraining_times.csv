@@ -1,0 +1,10 @@
+seed,method,seconds
+11,ssl_noise,1.588243852000005
+11,ssl_shift_noise,1.897144618000084
+11,ssl_shift_noise_mask,1.7027691159998994
+22,ssl_noise,1.2947728510000616
+22,ssl_shift_noise,1.650303066000106
+22,ssl_shift_noise_mask,1.802778427000021
+33,ssl_noise,1.2868449460002012
+33,ssl_shift_noise,1.8107447239999601
+33,ssl_shift_noise_mask,1.7058217700000569

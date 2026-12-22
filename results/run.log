@@ -1,0 +1,10 @@
+seed=11: noise pretraining 1.6s
+seed=11: shift_noise pretraining 1.9s
+seed=11: shift_noise_mask pretraining 1.7s
+seed=22: noise pretraining 1.3s
+seed=22: shift_noise pretraining 1.7s
+seed=22: shift_noise_mask pretraining 1.8s
+seed=33: noise pretraining 1.3s
+seed=33: shift_noise pretraining 1.8s
+seed=33: shift_noise_mask pretraining 1.7s
+All experiments complete.
