@@ -2,7 +2,7 @@
 
 NYU CS-GY 6953, Deep Learning Project 3, Fall 2026
 
-Team: Sakshi Sawant (Sakshi3003), Harshal Pimpalshende (Noobacker). Team-declared contribution share: 50% each.
+Team: Sakshi Sawant (sakshi03sawant), Harshal Pimpalshende (Noobacker). Team-declared contribution share: 50% each.
 
 ### Team contributions
 

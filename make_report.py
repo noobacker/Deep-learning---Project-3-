@@ -91,7 +91,7 @@ percent = [f"{int(100 * f)}%" for f in FRACTIONS]
 para("NYU TANDON SCHOOL OF ENGINEERING | CS-GY 6953 | FALL 2026", SMALL)
 para("Label Efficiency and Augmentation Robustness in Small-Scale "
      "Self-Supervised Learning", TITLE)
-para("<b>Sakshi Sawant</b> (Sakshi3003) &nbsp;&nbsp; "
+para("<b>Sakshi Sawant</b> (sakshi03sawant) &nbsp;&nbsp; "
      "<b>Harshal Pimpalshende</b> (Noobacker)")
 para("Deep Learning Project 3 | December 22, 2026", SMALL)
 para(f'<b>Code repository:</b> <link href="{REPO}" color="#12807a">{REPO}</link>')
